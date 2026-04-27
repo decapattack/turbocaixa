@@ -43,7 +43,7 @@ class DashboardService
 
     public function obterProdutosEstoqueBaixo()
     {
-        return Produto::whereColumn('estoque', '<=', 'estoque_minimo')->get();
+        return Produto::whereColumn('estoque_atual', '<=', 'estoque_minimo')->get();
     }
 
     public function obterUltimosPedidos(int $limite = 10)

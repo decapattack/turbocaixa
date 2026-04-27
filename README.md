@@ -24,7 +24,6 @@ TurboCaixa é um sistema ERP (Enterprise Resource Planning) completo, robusto e 
    ```powershell
    composer install
    npm install
-   npm run build
    ```
 
 2. **Configurar ambiente:**
@@ -38,10 +37,19 @@ TurboCaixa é um sistema ERP (Enterprise Resource Planning) completo, robusto e 
    php artisan migrate:fresh --seed
    ```
 
-4. **Rodar Servidor:**
+4. **Rodar Servidor (Windows 11):**
    ```powershell
    php artisan serve
    ```
+
+## ⚡ FrankenPHP / Octane
+
+- Este projeto está preparado para rodar com FrankenPHP em ambiente Linux.
+- Em Windows 11, use `php artisan serve` para desenvolvimento local.
+- Para iniciar Octane com FrankenPHP (Linux/WSL2):
+  ```powershell
+  composer octane:frankenphp
+  ```
 
 ## 🔐 Acesso e Permissões
 
